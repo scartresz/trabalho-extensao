@@ -1,0 +1,5 @@
+C:\Users\PC\Documents\extencao\c#\obj\Release\net10.0\win-x64\c#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Documents\extencao\c#\obj\Release\net10.0\win-x64\c#.AssemblyInfoInputs.cache
+C:\Users\PC\Documents\extencao\c#\obj\Release\net10.0\win-x64\c#.AssemblyInfo.cs
+C:\Users\PC\Documents\extencao\c#\obj\Release\net10.0\win-x64\c#.csproj.CoreCompileInputs.cache
+C:\Users\PC\Documents\extencao\c#\obj\Release\net10.0\win-x64\c#.sourcelink.json
